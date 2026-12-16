@@ -6,7 +6,7 @@ count = 0
 while True:
 
     try:
-        user_pick = int(input('Guess the no (1 - 100): '))
+        user_pick = int(input('Guess the no: '))
     except ValueError:
         print('Please enter a valid number.')
         continue
